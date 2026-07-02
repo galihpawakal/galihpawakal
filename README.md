@@ -3,19 +3,33 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=galihpawakal&label=Profile%20views&color=0e75b6&style=flat" alt="galihpawakal" />
+  <img src="https://img.shields.io/badge/Status-Open%20for%20Freelance%20%26%20Collab-brightgreen?style=flat" alt="status" />
 </p>
 
 <p align="center">
-  Fullstack Web Developer di <strong>Lancar.ai</strong>, saat ini sedang mengembangkan sistem <strong>Lancar AI & rekrutmen berbasis AI</strong>.<br/>
-  Berpengalaman membangun aplikasi web produksi menggunakan Laravel, PHP, JavaScript/TypeScript, dan MySQL, serta kini memperluas ke stack modern seperti React, Next.js, dan Nest.js.
+  Fullstack Web Developer at <strong>Lancar.ai</strong>, currently building <strong>Lancar AI</strong>, an AI-powered recruitment system.<br/>
+  Experienced in building production web applications with Laravel, PHP, JavaScript/TypeScript, and MySQL, and now expanding into modern stacks like React, Next.js, and Nest.js.
 </p>
 
-- 💼 Saat ini bekerja sebagai **Fullstack Developer** di **Lancar.ai** — mengembangkan sistem **Lancar AI & rekrutmen berbasis AI**
+- 💼 Currently working as a **Fullstack Developer** at **Lancar.ai** — building **Lancar AI**, an AI-powered recruitment system
 - 🛠️ Stack: **Laravel, CodeIgniter 4, PHP, JavaScript, TypeScript, React, Next.js, Nest.js, Node.js, Python, MySQL**
-- 🎓 Sarjana Teknik Informatika, **Universitas Raharja** (IPK 3.33/4)
-- 🌱 Sedang memperdalam **React, Next.js, Nest.js & TypeScript** untuk pengembangan fullstack modern
-- 📫 Bisa dihubungi lewat **galihpawakal111@gmail.com**
+- 🎓 Bachelor's Degree in Informatics Engineering, **Universitas Raharja** (GPA 3.33/4)
+- 🌱 Currently deepening my skills in **React, Next.js, Nest.js & TypeScript** for modern fullstack development
+- 📫 Reach me at **[galihpawakal111@gmail.com](mailto:galihpawakal111@gmail.com)**
 - 🇮🇩 Based in Indonesia
+
+<h3 align="left">🚀 Featured Work:</h3>
+
+- **Lancar AI** — AI-powered recruitment platform, currently in active development at Lancar.ai
+- **Bulk Email Portal (Laravel 10)** — mass email delivery system for enterprise customers at ION Network
+- **QR Check-in & Class Booking System** — real-time attendance and scheduling app for a sports e-commerce platform at SARAGA
+- **NON-ASN Attendance App (Laravel)** — final year project used by a local government office, improved reporting consistency by 20%
+- **CRUD & API Integration Projects** — internal apps built with CodeIgniter 4 during internship at Diskominfo Kabupaten Tangerang
+
+<h3 align="left">📈 Impact:</h3>
+
+- Helped 20 students improve their programming fundamentals scores by an average of 15% as a peer coding instructor
+- Improved departmental reporting consistency by 20% through a Laravel-based attendance system
 
 <h3 align="left">🔗 Connect with me:</h3>
 <p align="left">
@@ -93,4 +107,8 @@
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=galihpawakal" alt="galihpawakal" />
+</p>
+
+<p align="center">
+  <em>Have a project in mind? Let's talk — feel free to reach out anytime.</em>
 </p>
