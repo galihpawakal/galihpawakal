@@ -1,114 +1,140 @@
-<h1 align="center">Hi 👋, I'm Muhamad Galih Pawakal</h1>
-<h3 align="center">Fullstack Web Developer | Laravel • React • Next.js • TypeScript</h3>
+# Hi there, I'm Muhamad Galih Pawakal 👋
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=galihpawakal&label=Profile%20views&color=0e75b6&style=flat" alt="galihpawakal" />
-  <img src="https://img.shields.io/badge/Status-Open%20for%20Freelance%20%26%20Collab-brightgreen?style=flat" alt="status" />
-</p>
+<div align="center">
 
-<p align="center">
-  Fullstack Web Developer at <strong>Lancar.ai</strong>, currently building <strong>Lancar AI</strong>, an AI-powered recruitment system.<br/>
-  Experienced in building production web applications with Laravel, PHP, JavaScript/TypeScript, and MySQL, and now expanding into modern stacks like React, Next.js, and Nest.js.
-</p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Fullstack+Web+Developer;Laravel+%7C+React+%7C+Next.js;TypeScript+%7C+NestJS+%7C+Node.js;Building+Modern+Web+Applications;Always+Learning+New+Technologies" alt="Typing SVG" />
 
-- 💼 Currently working as a **Fullstack Developer** at **Lancar.ai** — building **Lancar AI**, an AI-powered recruitment system
-- 🛠️ Stack: **Laravel, CodeIgniter 4, PHP, JavaScript, TypeScript, React, Next.js, Nest.js, Node.js, Python, MySQL**
-- 🎓 Bachelor's Degree in Informatics Engineering, **Universitas Raharja** (GPA 3.33/4)
-- 🌱 Currently deepening my skills in **React, Next.js, Nest.js & TypeScript** for modern fullstack development
-- 📫 Reach me at **[galihpawakal111@gmail.com](mailto:galihpawakal111@gmail.com)**
-- 🇮🇩 Based in Indonesia
+  <p>
+    <b>Fullstack Web Developer | Backend Enthusiast | Problem Solver</b>
+  </p>
 
-<h3 align="left">🚀 Featured Work:</h3>
+  <img src="https://komarev.com/ghpvc/?username=galihpawakal&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 
-- **Lancar AI** — AI-powered recruitment platform, currently in active development at Lancar.ai
-- **Bulk Email Portal (Laravel 10)** — mass email delivery system for enterprise customers at ION Network
-- **QR Check-in & Class Booking System** — real-time attendance and scheduling app for a sports e-commerce platform at SARAGA
-- **NON-ASN Attendance App (Laravel)** — final year project used by a local government office, improved reporting consistency by 20%
-- **CRUD & API Integration Projects** — internal apps built with CodeIgniter 4 during internship at Diskominfo Kabupaten Tangerang
+  <a href="https://github.com/galihpawakal">
+    <img src="https://img.shields.io/github/followers/galihpawakal?label=Followers&style=for-the-badge&color=blue" alt="GitHub Followers" />
+  </a>
 
-<h3 align="left">📈 Impact:</h3>
+</div>
 
-- Helped 20 students improve their programming fundamentals scores by an average of 15% as a peer coding instructor
-- Improved departmental reporting consistency by 20% through a Laravel-based attendance system
+---
 
-<h3 align="left">🔗 Connect with me:</h3>
+## 👨‍💻 About Me
+
+I'm **Muhamad Galih Pawakal**, a Fullstack Web Developer from Indonesia who enjoys building scalable, efficient, and user-friendly web applications.
+
+I focus on backend development, API integration, database management, and modern frontend technologies.
+
+- 💼 Working in software development and building web applications.
+- 🚀 Experienced with Laravel, PHP, JavaScript, and TypeScript.
+- 🧠 Exploring modern technologies such as React, Next.js, and NestJS.
+- 🗄️ Interested in database architecture, REST APIs, and system development.
+- 🤖 Interested in AI-powered applications and automation.
+- 🌱 Always learning, improving, and building something new.
+- 📫 Email: **galihpawakal111@gmail.com**
+- 🌍 Location: Indonesia
+
+---
+
+## 🛠️ Tech Stack
+
+### Backend Development
+
 <p align="left">
-  <a href="https://www.linkedin.com/in/galihpawakal/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" />
-  </a>
-  <a href="https://instagram.com/galihpawakal" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="instagram" />
-  </a>
-  <a href="mailto:galihpawakal111@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=php,laravel,codeigniter,nodejs,nestjs,python" />
 </p>
 
-<h3 align="left">☕ Support Me:</h3>
+### Frontend Development
+
 <p align="left">
-  <a href="https://bagibagi.co/galihpawakal" target="_blank">
-    <img src="https://img.shields.io/badge/Support%20Me-Bagibagi-red?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Support Me on Bagibagi" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,bootstrap" />
 </p>
 
-<h3 align="left">🛠️ Languages and Tools:</h3>
+### Database & Tools
+
 <p align="left">
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="40" height="40"/>
-  </a>
-  <a href="https://nextjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="nextjs" width="40" height="40"/>
-  </a>
-  <a href="https://nestjs.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg" alt="nestjs" width="40" height="40"/>
-  </a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-  </a>
-  <a href="https://laravel.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" alt="laravel" width="40" height="40"/>
-  </a>
-  <a href="https://codeigniter.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/codeigniter/codeigniter-plain.svg" alt="codeigniter" width="40" height="40"/>
-  </a>
-  <a href="https://www.php.net" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="nodejs" width="40" height="40"/>
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="mysql" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="html5" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="css3" width="40" height="40"/>
-  </a>
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" alt="bootstrap" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/>
-  </a>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,postman,vscode" />
 </p>
 
-<h3 align="left">📊 GitHub Stats:</h3>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=galihpawakal&show_icons=true&locale=en&layout=compact" alt="galihpawakal" />
-</p>
+---
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=galihpawakal" alt="galihpawakal" />
-</p>
+## 🚀 Featured Projects
 
-<p align="center">
-  <em>Have a project in mind? Let's talk — feel free to reach out anytime.</em>
-</p>
+| Project | Description | Technology |
+|---|---|---|
+| **Lancar AI** | AI-powered recruitment and candidate screening platform | Laravel, AI, Web Technologies |
+| **Bulk Email Portal** | Enterprise mass email delivery system | Laravel 10, PHP |
+| **QR Check-in & Booking** | Sports booking, scheduling, and attendance management | Laravel, MySQL |
+| **NON-ASN Attendance** | Employee attendance system with GPS tracking | Laravel, MySQL |
+| **CRUD & API Integration** | Internal applications and API integrations | CodeIgniter 4, PHP |
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=galihpawakal&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=galihpawakal&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+  <br/>
+
+  <img width="70%" src="https://streak-stats.demolab.com?user=galihpawakal&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+</div>
+
+---
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/galihpawakal/galihpawakal/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/galihpawakal/galihpawakal/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/galihpawakal/galihpawakal/output/github-contribution-grid-snake.svg">
+  </picture>
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+  <a href="https://www.linkedin.com/in/galihpawakal/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+
+  <a href="https://instagram.com/galihpawakal">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+
+  <a href="mailto:galihpawakal111@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+
+  <a href="https://github.com/galihpawakal">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+
+</div>
+
+---
+
+## ☕ Support My Work
+
+<div align="center">
+
+  <a href="https://bagibagi.co/galihpawakal">
+    <img src="https://img.shields.io/badge/Support%20Me-BagiBagi-red?style=for-the-badge&logo=buymeacoffee&logoColor=white" />
+  </a>
+
+  <br/><br/>
+
+  **Thanks for visiting my profile!**
+
+  *"Great things are built one line of code at a time."* 🚀
+
+</div>
