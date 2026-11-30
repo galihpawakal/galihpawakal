@@ -181,13 +181,11 @@ Currently exploring Python-based data collection from online automotive marketpl
 
 ---
 
+
 ## `> activity_graph`
 
-<div align="center">
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=galihpawakal&bg_color=050816&color=00d4ff&line=0e75b6&point=ffffff&area=true&hide_border=true&custom_title=GALIH%20PAWAKAL%20-%20CODING%20ACTIVITY)
 
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=galihpawakal&bg_color=050816&color=00d4ff&line=0e75b6&point=ffffff&area=true&hide_border=true&custom_title=GALIH%20PAWAKAL%20-%20CODING%20ACTIVITY" alt="GitHub Activity Graph" />
-
-</div>
 
 ---
 
